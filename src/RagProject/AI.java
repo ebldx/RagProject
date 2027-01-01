@@ -13,7 +13,7 @@ import org.json.JSONObject;
 import static java.util.stream.StreamSupport.stream;
 
 
-public class AI {
+abstract class AI {
     public enum SupportedModelTypes {LANGUAGE, EMBEDDING, NEITHER}
     private final HttpClient client;
     private final URI baseURI;
